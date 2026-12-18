@@ -140,7 +140,7 @@ class CalendarViewModel @Inject constructor(
     fun deleteEvent(event: CalendarEvent) {
         viewModelScope.launch {
             deleteEventUseCase(event)
-            _uiState.update { it.copy(statusMessage = "Deleted "${event.title}"") }
+            _uiState.update { it.copy(statusMessage = "Deleted \"${event.title}\"") }
         }
     }
 

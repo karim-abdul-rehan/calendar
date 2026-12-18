@@ -173,7 +173,7 @@ fun EventDetailScreen(
         AlertDialog(
             onDismissRequest = { showDeleteConfirm = false },
             title = { Text("Delete event?") },
-            text = { Text("This will permanently remove "${event.title}".") },
+            text = { Text("This will permanently remove \"${event.title}\".") },
             confirmButton = {
                 TextButton(
                     onClick = {
